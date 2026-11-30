@@ -1,0 +1,11 @@
+# One-click deploy on Render (free plan): New + > Blueprint > select this repo, then set LLM_API_KEY.
+services:
+  - type: web
+    name: docmind
+    runtime: docker
+    plan: free
+    envVars:
+      - key: LLM_API_KEY
+        sync: false
+      - key: EMBEDDER
+        value: local
